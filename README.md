@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://choutes.com"><b>Website</b></a> &nbsp;&middot;&nbsp;
-  <a href="https://help.choutes.com"><b>Help Center</b></a> &nbsp;&middot;&nbsp;
+  <a href="https://wiki.choutes.com"><b>Wiki</b></a> &nbsp;&middot;&nbsp;
   <a href="https://discord.gg/nYdsKv7Fra"><b>Discord</b></a> &nbsp;&middot;&nbsp;
   <a href="https://www.tiktok.com/@choutes"><b>TikTok</b></a> &nbsp;&middot;&nbsp;
   <a href="https://choutes.com/donate.html"><b>Donate</b></a>
@@ -22,7 +22,7 @@ Brand assets and the default community files of Choutes Project on GitHub.
 | [CONTRIBUTING.md](CONTRIBUTING.md) | How to report problems and submit changes |
 | [SECURITY.md](SECURITY.md) | How to report security vulnerabilities |
 
-Bug reports and suggestions go to the [issue tracker](https://github.com/Choutes-Project/Choutes-Project/issues); questions and help to the [Help Center](https://help.choutes.com) and the [Choutes Project Discord server](https://discord.gg/nYdsKv7Fra).
+Bug reports and suggestions go to the [issue tracker](https://github.com/Choutes-Project/Choutes-Project/issues); questions and help to the [Wiki](https://wiki.choutes.com) and the [Choutes Project Discord server](https://discord.gg/nYdsKv7Fra).
 
 ---
 

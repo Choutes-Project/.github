@@ -10,7 +10,7 @@ When you report a problem, describe what you did, what you expected, and what ha
 
 ## Questions and help
 
-Ask questions and get help on the [Choutes Project Discord server](https://discord.gg/nYdsKv7Fra) and in the [Help Center](https://help.choutes.com).
+Ask questions and get help on the [Choutes Project Discord server](https://discord.gg/nYdsKv7Fra) and in the [Wiki](https://wiki.choutes.com).
 
 Report security vulnerabilities privately, as described in the [security policy](SECURITY.md).
 

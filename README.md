@@ -12,11 +12,11 @@
 
 # .github
 
-Brand assets and the default community files of Choutes Project on GitHub.
+Brand assets and the default community files of Choutes Project on GitHub. Everything about Choutes Project itself is on [choutes.com](https://choutes.com).
 
 | File | Purpose |
 | --- | --- |
-| [assets/](assets) | Banner, logo, the Choutes Project stick figure, and screenshots of version 2026.11.28 |
+| [assets/](assets) | Banner, logo, the Choutes Project stick figure, and screenshots |
 | [FUNDING.yml](FUNDING.yml) | The Sponsor button of every repository |
 | [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) | Standards of behavior on the Discord server and on GitHub |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | How to report problems and submit changes |
